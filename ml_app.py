@@ -133,7 +133,7 @@ with st.sidebar:
     st.markdown("""
     <div style='font-size:0.75rem; color:#475569; text-align:center;'>
         CAT411 Capstone · Lehigh University<br>
-        Spring 2026 · Sirisha Kedarsetty
+        Spring 2026 · 
     </div>
     """, unsafe_allow_html=True)
 
